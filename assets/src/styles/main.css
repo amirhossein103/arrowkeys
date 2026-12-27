@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* WordPress PHP templates */
+@source "../../**/*.php";
+
+/* TypeScript */
+@source "../ts/**/*.ts";
+
+@theme {
+    --font-sans: "Vazirmatn", sans-serif;
+
+    /* Brand */
+    --color-brand-yellow: #FFE588;
+    --color-brand-orange: #F79D65;
+    --color-brand-coral: #F35252;
+    --color-brand-mint: #5EF2D5;
+    --color-brand-blue: #60B5FF;
+
+    /* Semantic */
+    --color-action: #1976D2;
+    --color-success: #087F6B;
+    --color-danger: #D93636;
+
+    /* Neutral */
+    --color-ink: #18212F;
+    --color-muted: #64748B;
+    --color-border: #E7ECF2;
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+
+}
+
+/* Global typography */
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("../../static/fonts/Vazirmatn.woff2")
+    format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans), serif;
+    }
+
+    button,
+    input,
+    textarea {
+        font: inherit;
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name": "amirhossein103/arrowkeys",
+    "description": "Arrowkeys wordpress theme",
+    "type": "wordpress-theme",
+    "autoload": {
+        "psr-4": {
+            "ArrowKeys\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "amirhossein103",
+            "email": "amir.lalehei@gmail.com"
+        }
+    ],
+    "minimum-stability": "alpha",
+    "require": {}
+}
