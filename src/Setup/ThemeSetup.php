@@ -24,6 +24,53 @@ class ThemeSetup {
 				'script',
 			] );
 
+		register_nav_menus([
+			'primary' => __('منوی اصلی هدر', 'arrowkeys'),
+
+			'footer_library' => __('فوتر - کتابخانه', 'arrowkeys'),
+
+			'footer_about' => __('فوتر - درباره ArrowKeys', 'arrowkeys'),
+		]);
+
+		register_post_type('lesson', [
+			'labels' => [
+				'name'          => __('درس‌ها', 'arrowkeys'),
+				'singular_name' => __('درس', 'arrowkeys'),
+			],
+			'public'       => true,
+			'show_in_rest' => true,
+			'has_archive' => true,
+			'rewrite' => [
+				'slug' => 'lessons',
+			],
+			'exclude_from_search' => false,
+			'supports' => [
+				'title',
+				'editor',
+				'excerpt',
+				'thumbnail',
+				'revisions',
+				'author',
+				'comments'
+			],
+			'menu_position' => 5,
+			'menu_icon' => 'dashicons-book-alt',
+		]);
+
+		register_taxonomy('subject', ['lesson'], [
+			'labels' => [
+				'name'          => __('موضوعات', 'arrowkeys'),
+				'singular_name' => __('موضوع', 'arrowkeys'),
+			],
+			'public'       => true,
+			'hierarchical' => true,
+			'show_in_rest' => true,
+			'rewrite' => [
+				'slug' => 'subject',
+				'hierarchical' => true,
+			],
+		]);
+
 	}
 	function registerWidgets(): void {
 		register_sidebar( [

@@ -1,5 +1,12 @@
 <?php
+
+declare(strict_types=1);
+
+get_template_part('template-parts/footer/site-footer');
+
 wp_footer();
+
 ?>
+
 </body>
 </html>

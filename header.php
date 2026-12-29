@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <?php wp_head(); ?>
 </head>
-<body <?php body_class('min-h-screen bg-slate-50 text-ink antialiased'); ?>>
+<body id="id="page-top"" <?php body_class('min-h-screen bg-slate-50 text-ink antialiased'); ?>>
 
 <?php wp_body_open(); ?>
 
